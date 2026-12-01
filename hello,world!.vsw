@@ -1,0 +1,24 @@
+</--> Welcome to VSW-Lang! This is a comment. <-->
+{title}VSW-Lang v1.0{(title)}
+{btn name="btn"}Hello, world!{(btn}
+
+</--> Quick Inline Styling <-->
+(body) <box-shadow> inset 0 0 40px blue>
+(btn) <box-shadow> 1px 1px 5px 5px blue>
+
+</--> Full CSS Block <-->
+{CSS}
+/* put your CSS here! */
+.btn:hover {
+  transform: scale(1.06);
+  filter: brightness(1.3);
+}
+{(CSS)}
+
+</--> JavaScript Block <-->
+{JS}
+// put your js here!
+document.querySelector(".btn").addEventListener("click", function() {
+  alert("VSW-Lang works!");
+});
+{(JS)}
